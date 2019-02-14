@@ -19,3 +19,7 @@ Welcome to the BitmapImageProcessing wiki!
 # Conversion to grayscale example:
 ![original](https://github.com/sakky016/BitmapImageProcessing/blob/master/SampleImages/6_rgb.bmp)
 ![modified](https://github.com/sakky016/BitmapImageProcessing/blob/master/SampleImages/6_grayscale.bmp)
+
+# Image blurring example:
+![original](https://github.com/sakky016/BitmapImageProcessing/blob/master/SampleImages/7_original.bmp)
+![modified](https://github.com/sakky016/BitmapImageProcessing/blob/master/SampleImages/7_blurred.bmp)
